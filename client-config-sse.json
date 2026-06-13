@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sogo": {
+      "command": "node",
+      "args": [
+        "-e",
+        "require('events').EventEmitter.defaultMaxListeners = 15; const EventSource = require('eventsource'); const es = new EventSource('http://localhost:8000/sse'); es.onmessage = (m) => console.log(m.data); es.onerror = (e) => console.error(e);"
+      ],
+      "//": "Wait, Codex/Claude desktop standard MCP doesn't natively support SSE via config directly yet unless using a bridge. Actually, standard MCP client configuration for SSE is supported in some clients."
+    }
+  }
+}

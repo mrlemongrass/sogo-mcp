@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "sogo": {
+      "command": "python",
+      "args": ["/absolute/path/to/sogo-mcp/server.py"],
+      "env": {
+        "SOGO_HOST": "mail.example.com",
+        "SOGO_USER": "your_email@example.com",
+        "SOGO_PASS": "your_password"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+fastmcp      # Standard MCP Python framework
+imapclient   # Simplifies IMAP search/fetch operations over raw imaplib
+caldav       # CalDAV client for SOGo calendar operations
+vobject      # Parses vCard/iCalendar data
+requests     # For direct CardDAV PROPFIND requests if needed

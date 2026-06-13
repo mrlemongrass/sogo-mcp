@@ -1,0 +1,12 @@
+services:
+  sogo-mcp:
+    build: .
+    ports:
+      - "${MCP_PORT:-8000}:8000"
+    env_file:
+      - .env
+    environment:
+      - SOGO_HOST=${SOGO_HOST}
+      - SOGO_USER=${SOGO_USER}
+      - SOGO_PASS=${SOGO_PASS}
+    restart: unless-stopped
